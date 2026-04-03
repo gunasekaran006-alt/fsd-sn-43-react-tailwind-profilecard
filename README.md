@@ -4,8 +4,6 @@ A sleek, responsive, and highly interactive Developer Profile Card built using *
 
 ## 📸 Project Demo
 
-> **Note to Developer:** Replace the image path below with your actual screenshot!
-
 ![Developer Profile Card Demo](./src/assets/Demo.jpg)
 
 ---
